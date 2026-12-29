@@ -134,3 +134,35 @@ img {
   color: #1b2230;
   background-color: #ffb020;
 }
+main{
+  padding: 16px;
+}
+.filter-panel{
+  display: none;
+  padding: 16px;
+  border: 1px solid #d6dce5;
+  border-radius: 12px; 
+  background-color: #ffffff;
+}
+.product-grid{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.product-card{
+  flex: 1 1 100%;
+  padding: 12px;
+  border: 1px solid #d6dce5;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+.add-link{
+  display: block;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  color:#ffffff;
+  background-color: #1d4ed8;
+}
